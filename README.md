@@ -20,13 +20,12 @@
 5. [Tools & Technologies](#️-tools--technologies)
 6. [Project Workflow](#-project-workflow)
 7. [Data Cleaning & Validation](#-data-cleaning--validation)
-8. [Analysis](#️-analysis)
+8. [Analysis (SQL)](#️-analysis)
 9. [Dashboard & Visualization](#-dashboard--visualization)
 10. [Key Insights](#-key-insights)
 11. [Business Recommendations](#-business-recommendations)
-12. [Project Report](#-project-report)
-13. [Conclusion](#-conclusion)
-14. [Repository Structure](#-repository-structure)
+12. [Conclusion](#-conclusion)
+13. [Repository Structure](#-repository-structure)
 
 ---
 
@@ -90,45 +89,13 @@ The datasets are connected through marketing channel and campaign information to
 The project follows three main phases, moving from raw data preparation to business analysis and visualization.
 
 ```mermaid
-flowchart TD
-    A["Raw CSV Datasets"] --> B["Python: Data Cleaning"]
-    B --> C["Exploratory Data Analysis"]
-    C --> D["Cleaned CSV Files"]
-    D --> E["PostgreSQL: Data Loading"]
-    E --> F["Aggregation and SQL Analysis"]
-    F --> G["Nine Analysis-Ready Output Tables"]
-    G --> H["Power BI Dashboard"]
-    H --> I["Business Insights"]
-    I --> J["Strategic Recommendations"]
+flowchart LR
+    A[Data Preparation] --> B[Data Cleaning]
+    B --> C[EDA]
+    C --> D[SQL Analysis]
+    D --> E[Power BI Dashboard]
+    E --> F[Insights & Recommendations]
 ```
-
-### Phase 1: Python – Data Cleaning & EDA
-
-- Loaded the advertising spend and customer signup datasets.
-- Inspected data dimensions, data types, missing values, and duplicate records.
-- Standardized date formats, channel names, and campaign labels.
-- Corrected data types and prepared cleaned datasets.
-- Performed exploratory analysis of advertising spend, engagement, signups, paying customers, and revenue.
-- Calculated initial performance metrics to establish a baseline for further analysis.
-
-### Phase 2: PostgreSQL – Data Analysis
-
-- Loaded the cleaned datasets into PostgreSQL.
-- Aggregated advertising and signup data separately before joining to maintain the correct level of detail.
-- Used `GROUP BY`, aggregate functions, `JOIN`, and `LEFT JOIN` to combine summarized data.
-- Calculated CTR, CPC, cost per signup, CAC, ROAS, and ROI.
-- Used `CASE WHEN` to classify campaign profitability.
-- Created nine analysis-ready output tables for Power BI.
-- Reconciled SQL results with Python calculations to validate the analysis.
-
-**Important:** The raw datasets have different levels of detail. Joining them directly would multiply advertising spend records and inflate the results approximately 488 times. Therefore, aggregation was performed before joining.
-
-### Phase 3: Power BI – Dashboard Development
-
-- Imported the nine SQL output tables into Power BI.
-- Created separate dashboard pages for marketing spend and returns, and customer journey and trends.
-- Developed KPI cards, comparative charts, funnel visualizations, and monthly trend analysis.
-- Presented campaign profitability and acquisition efficiency to support budget allocation decisions.
 
 ## 🧹 Data Cleaning & Validation
 
@@ -142,26 +109,11 @@ Data preparation was performed in Python before loading the datasets into Postgr
 - Standardized marketing channel and campaign labels.
 - Prepared separate cleaned CSV files for advertising spend and signup data.
 
-**Validation activities:**
-
-- Checked row counts and duplicate records.
-- Verified relationships between channel and campaign fields.
-- Checked for unexpected values and analytical inconsistencies.
-- Compared Python calculations with PostgreSQL results.
-- Confirmed that SQL outputs reconciled with the initial Python analysis.
-
 **Detailed documentation:** [`Python Data Cleaning & EDA Notebook`](01_python/01_Python_Data_Cleaning_and_EDA.ipynb)
 
-## 🗄️ Analysis (SQL & EDA)
+## 🗄️ Analysis (SQL)
 
 The analysis combines exploratory data analysis in Python with business-focused SQL analysis in PostgreSQL.
-
-**Python EDA covered:**
-- Advertising spend and engagement by channel.
-- Campaign-level clicks, impressions, and spend.
-- Signup and paying customer distribution.
-- Revenue and subscription conversion.
-- Initial advertising return calculations.
 
 **SQL analysis covered:**
 
@@ -177,7 +129,6 @@ The analysis combines exploratory data analysis in Python with business-focused 
 Nine summary tables were exported from PostgreSQL to support the Power BI dashboard.
 
 **Explore the analysis:**
-- [Python EDA Notebook](01_python/01_Python_Data_Cleaning_and_EDA.ipynb)
 - [SQL Analysis Queries](02_sql/marketing_analysis_queries.sql)
 - [SQL Output Tables](02_sql/outputs/)
 
@@ -191,26 +142,11 @@ This page evaluates advertising investment, engagement, acquisition efficiency, 
 
 ![Marketing Campaign Dashboard - Spend and Return](images/dashboard_page1_spend_and_return.png)
 
-**Key areas covered:**
-- Advertising spend distribution.
-- Channel and campaign engagement.
-- Cost per click and acquisition efficiency.
-- Revenue generated from advertising.
-- ROAS and ROI comparisons.
-- Campaign profitability.
-
 ### Page 2: Customer Journey & Trends
 
 This page focuses on customer conversion, subscription plans, monthly performance, and non-paid acquisition sources.
 
 ![Marketing Campaign Dashboard - Journey and Trends](images/dashboard_page2_journey_and_trends.png)
-
-**Key areas covered:**
-- Impression-to-click-to-signup-to-paid funnel.
-- Signup-to-paid conversion rates.
-- Monthly and annual subscription plan mix.
-- Monthly advertising spend, CAC, and ROAS trends.
-- Organic and referral customer acquisition.
 
 **Dashboard file:** [`Marketing Campaign Dashboard.pbix`](03_power_bi/Marketing_Campaign_Dashboard.pbix)
 
@@ -278,23 +214,11 @@ Bring CAC down from approximately $95 to $39 per paying customer, aligning acqui
 
 These sources contribute 24.7% of paying customers without direct advertising costs. Maintaining and strengthening these acquisition sources can reduce dependence on paid advertising.
 
-## 📑 Project Report
-
-The complete analytical work is documented through the Python EDA notebook, PostgreSQL analysis queries, exported summary tables, and Power BI dashboard.
-
-For a detailed understanding of the project:
-
-- [Python Data Cleaning & EDA](01_python/01_Python_Data_Cleaning_and_EDA.ipynb)
-- [SQL Analysis](02_sql/marketing_analysis_queries.sql)
-- [SQL Analysis Outputs](02_sql/outputs/)
-- [Power BI Dashboard](03_power_bi/Marketing_Campaign_Dashboard.pbix)
 
 ## 🏁 Conclusion
 
 This project demonstrates how marketing performance can be evaluated beyond surface-level engagement metrics by connecting advertising investment with actual customer acquisition and revenue.
-
 The analysis identifies significant differences in campaign profitability, highlights the gap between signup generation and paid conversion, and reveals that a substantial portion of advertising spend does not recover its cost within the first 90 days.
-
 By combining Python, PostgreSQL, and Power BI, the project transforms raw marketing data into actionable business insights and provides a data-driven foundation for improving campaign performance and allocating advertising budgets more effectively.
 
 ## 📁 Repository Structure
@@ -303,7 +227,7 @@ By combining Python, PostgreSQL, and Power BI, the project transforms raw market
 marketing-campaign-performance-analysis/
 │
 ├── README.md
-├── .gitignore
+|
 │
 ├── data/
 │   ├── raw/
@@ -333,7 +257,7 @@ marketing-campaign-performance-analysis/
 │
 ├── 03_power_bi/
 │   ├── Marketing_Campaign_Dashboard.pbix
-│   └── theme.json
+│   
 │
 └── images/
     ├── dashboard_page1_spend_and_return.png
