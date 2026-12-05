@@ -1,0 +1,13 @@
+"plan","channel","customers","revenue","revenue_per_customer","customer_share_pct"
+"annual","Paid Search",246,19677.54,79.99,10.91
+"annual","Paid Social",186,14878.14,79.99,8.25
+"annual","Organic",104,8318.96,79.99,4.61
+"annual","Referral",72,5759.28,79.99,3.19
+"annual","Affiliate",39,3119.61,79.99,1.73
+"annual","Display",6,479.94,79.99,0.27
+"monthly","Paid Search",651,16733.25,25.70,28.87
+"monthly","Paid Social",445,11298.69,25.39,19.73
+"monthly","Organic",241,6153.84,25.53,10.69
+"monthly","Referral",140,3716.28,26.54,6.21
+"monthly","Affiliate",123,3196.80,25.99,5.45
+"monthly","Display",2,59.94,29.97,0.09
