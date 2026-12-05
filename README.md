@@ -140,13 +140,13 @@ An interactive Power BI dashboard was developed to present marketing performance
 
 This page evaluates advertising investment, engagement, acquisition efficiency, and campaign profitability.
 
-![Marketing Campaign Dashboard - Spend and Return](images/dashboard_page1_spend_and_return.png)
+![Marketing Campaign Dashboard - Spend and Return](images/dashboard_page1_spend_&_return.png)
 
 ### Page 2: Customer Journey & Trends
 
 This page focuses on customer conversion, subscription plans, monthly performance, and non-paid acquisition sources.
 
-![Marketing Campaign Dashboard - Journey and Trends](images/dashboard_page2_journey_and_trends.png)
+![Marketing Campaign Dashboard - Journey and Trends](images/dashboard_page2_journey_&_trends.png)
 
 **Dashboard file:** [`Marketing Campaign Dashboard.pbix`](03_power_bi/Marketing_Campaign_Dashboard.pbix)
 
@@ -154,72 +154,37 @@ This page focuses on customer conversion, subscription plans, monthly performanc
 
 The analysis revealed the following findings:
 
-**1. Advertising budget is concentrated in two channels.**
+**1. Advertising investment does not recover its cost within 90 days:** The company spends $124,886 and generates $69,444 in revenue, resulting in a blended ROAS of 0.56. The average paid CAC is $73.55.
 
-Paid Social (37.6%) and Paid Search (36.9%) account for approximately 74% of the total advertising budget of $124,886.
+**2. Advertising budget is concentrated in two channels:** Paid Social (37.6%) and Paid Search (36.9%) account for approximately 74% of the total advertising budget of $124,886.
 
-**2. Customer acquisition costs vary significantly across channels.**
+**3. Only two of six campaigns are profitable:** Brand Search (ROAS 1.91) and Retargeting (ROAS 1.34) are the only profitable campaigns. Together, they consume 18.6% of advertising spend but generate 53.1% of advertising revenue.
 
-Paid Search has the lowest CAC at $51 per paying customer, followed by Paid Social at $74 and Affiliate at $95. Display has the highest CAC at $2,057, compared with the overall paid average of $73.55.
+**4. Customer acquisition costs vary significantly across channels:** Paid Search has the lowest CAC at $51 per paying customer, followed by Paid Social at $74 and Affiliate at $95. Display has the highest CAC at $2,057, compared with the overall paid average of $73.55.
 
-**3. Advertising investment does not recover its cost within 90 days.**
+**5. Most customer drop-off occurs between signup and payment:** Only 11.9% of signups convert into paying customers. Conversion rates vary from approximately 21% for Brand and Generic Search to around 3% for Prospecting Video and Display Network.
 
-The company spends $124,886 and generates $69,444 in revenue, resulting in a blended ROAS of 0.56. The average paid CAC is $73.55.
+**6. Low signup costs do not necessarily translate into efficient customer acquisition:** Prospecting Video has a low cost per signup of $5.23 but a much higher CAC of $159 per paying customer.
 
-**4. Only two of six campaigns are profitable.**
+**7. Overall marketing efficiency improves as Display spending is reduced:** No channel reaches break-even in any month. However, reducing Display spending contributes to an improvement in blended ROAS from 0.54 in January to 0.60 in June.
 
-Brand Search (ROAS 1.91) and Retargeting (ROAS 1.34) are the only profitable campaigns. Together, they consume 18.6% of advertising spend but generate 53.1% of advertising revenue.
-
-**5. Most customer drop-off occurs between signup and payment.**
-
-Only 11.9% of signups convert into paying customers. Conversion rates vary from approximately 21% for Brand and Generic Search to around 3% for Prospecting Video and Display Network.
-
-**6. Low signup costs do not necessarily translate into efficient customer acquisition.**
-
-Prospecting Video has a low cost per signup of $5.23 but a much higher CAC of $159 per paying customer.
-
-**7. Overall marketing efficiency improves as Display spending is reduced.**
-
-No channel reaches break-even in any month. However, reducing Display spending contributes to an improvement in blended ROAS from 0.54 in January to 0.60 in June.
-
-**8. Organic and referral sources contribute significantly to customer acquisition.**
-
-Together, they account for 24.7% of paying customers without direct advertising spend.
+**8. Organic and referral sources contribute significantly to customer acquisition:** Together, they account for 24.7% of paying customers without direct advertising spend.
 
 ## 🚀 Business Recommendations
 
 Based on the analysis, the following actions are recommended:
 
-**1. Stop Display advertising.**
-
-Display generates only $540 in revenue against $16,455 in advertising spend, resulting in a ROAS of 0.03. Stopping this investment could improve blended ROAS from 0.56 to approximately 0.64 and reduce paid CAC from $73.55 to approximately $64.
-
-**2. Prioritize Brand Search and Retargeting.**
-
-These are the only campaigns generating positive returns, with ROAS values of 1.91 and 1.34, respectively. They should be prioritized for carefully monitored budget increases.
-
-**3. Reduce Prospecting Video investment.**
-
-Its high CAC of $159 compared with approximately $41 in revenue per customer indicates poor acquisition economics. Reduce spending until signup-to-paid conversion improves.
-
-**4. Improve Generic Search efficiency.**
-
-Reduce its CPC from $1.62 to approximately $0.76 to reach the estimated break-even requirement, assuming conversion performance remains unchanged.
-
-**5. Set a cost target for Finance Blogs.**
-
-Bring CAC down from approximately $95 to $39 per paying customer, aligning acquisition cost with the revenue generated per customer.
-
-**6. Protect organic and referral acquisition.**
-
-These sources contribute 24.7% of paying customers without direct advertising costs. Maintaining and strengthening these acquisition sources can reduce dependence on paid advertising.
+1. Keep Display switched off, as it returned $540 on $16,455 of spend as stopping this investment could improve blended ROAS from 0.56 to approximately 0.64 and reduce paid CAC from $73.55 to approximately $64.
+2. Prioritise budget for Brand Search and Retargeting, the only campaigns with ROAS above 1.
+3. Cut Prospecting Video spend until its signup-to-paid rate (3.3%) improves.
+4. Bring Generic Search's cost per click from $1.62 down to about $0.76 to break even.
+5. Cap Finance Blogs at about $39 per paying customer, against $95 today, aligning acquisition cost with the revenue generated per customer.
+6. Maintaining and strengthening the Organic & Referral acquisition sources can reduce dependence on paid advertising as they bring 24.7% of paying customers at no ad cost.
 
 
 ## 🏁 Conclusion
 
-This project demonstrates how marketing performance can be evaluated beyond surface-level engagement metrics by connecting advertising investment with actual customer acquisition and revenue.
-The analysis identifies significant differences in campaign profitability, highlights the gap between signup generation and paid conversion, and reveals that a substantial portion of advertising spend does not recover its cost within the first 90 days.
-By combining Python, PostgreSQL, and Power BI, the project transforms raw marketing data into actionable business insights and provides a data-driven foundation for improving campaign performance and allocating advertising budgets more effectively.
+This project shows how marketing performance can be judged beyond engagement metrics by linking ad spend to paying customers and revenue. It reveals large differences in campaign profitability and a gap between signups and paid conversion, with much of the ad budget not recovered within 90 days. Built with Python, PostgreSQL and Power BI, it gives a data-driven basis for allocating advertising budgets more effectively.
 
 ## 📁 Repository Structure
 
