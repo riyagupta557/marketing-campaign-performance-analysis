@@ -109,7 +109,7 @@ Data preparation was performed in Python before loading the datasets into Postgr
 - Standardized marketing channel and campaign labels.
 - Prepared separate cleaned CSV files for advertising spend and signup data.
 
-**Detailed documentation:** [Python Data Cleaning & EDA Notebook](python/Python_Data_Cleaning_and_EDA.ipynb)
+**Detailed documentation:** [Python Data Cleaning & EDA Notebook](python/Python_Data_Cleaning_EDA.ipynb)
 
 ## 🗄️ Analysis (SQL)
 
@@ -148,7 +148,7 @@ This page focuses on customer conversion, subscription plans, monthly performanc
 
 ![Marketing Campaign Dashboard - Journey and Trends](images/dashboard_page2_journey_&_trends.png)
 
-**Dashboard file:** [Marketing Campaign Dashboard.pbix](power_bi/Marketing%20Campaign%20Dashboard.pbix)
+**Dashboard file:** [Marketing Campaign Dashboard.pbix](power_bi/Marketing%20Campaign%20Performance%20Analysis.pbix)
 
 ## 💡 Key Insights
 
